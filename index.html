@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV Split · 本地大表按行数/按字段拆分成多份 CSV</title>
+<style>
+body{max-width:780px;margin:48px auto;padding:0 24px;font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1f2328}
+h1{font-size:28px;margin-bottom:8px}
+h2{font-size:20px;margin-top:32px;border-bottom:1px solid #d0d7de;padding-bottom:6px}
+a{color:#0969da}
+code,pre{background:#f6f8fa;border-radius:4px}
+code{padding:2px 5px}
+pre{padding:12px 16px;overflow-x:auto;font-size:14px}
+li{margin:6px 0}
+.lead{color:#57606a;font-size:17px}
+.buy{display:inline-block;background:#0969da;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:600;margin:10px 0}
+.buy:hover{background:#0757ab}
+.note{background:#fbefff;border-left:4px solid #8250df;padding:10px 14px;margin:18px 0}
+.foot{color:#57606a;font-size:13px;margin-top:40px;border-top:1px solid #d0d7de;padding-top:14px}
+</style>
+</head>
+<body>
+<h1>CSV Split · 本地大表拆分</h1>
+<p class="lead">一份几千行订单表、报名表、库存表要按仓库/地区/渠道分给不同人，或按每 200 行切块上传，本机一键拆好，数据不上传。</p>
+
+<div class="note">纯本地单文件 · 零依赖 · 零账号 · 不联网 · 不上传任何一行数据</div>
+
+<ul>
+  <li>读 <code>.csv</code> / <code>.json</code>，按固定行数切块（<code>--rows</code>）或按某列值分组（<code>--by</code>）</li>
+  <li>每个分片自带表头，中文与特殊字符文件名自动安全化，重名自动加序号</li>
+  <li>导出分片清单 CSV + Markdown 报告 + JSON 明细</li>
+  <li>免费版单次最多 500 行、按行数切块；<strong>¥29 买断</strong>解锁无限行 + 按字段分组 + 自定义分片前缀</li>
+</ul>
+
+<h2>快速试用</h2>
+<pre>python csv_split.py split --in orders.csv --out dist --rows 200
+python csv_split.py split --in orders.csv --out dist --by 仓库 --code 你的授权码
+set SP_CODE=你的授权码</pre>
+<p>付款后爱发电自动发送一码一单的 Pro 授权码，长期有效。</p>
+
+<p><a class="buy" href="https://afdian.com/a/local-ai-tools?plan_id=68beb24c01a311f28eaa52540083324c">¥29 买断 · 微信 / 支付宝（爱发电自动发码）</a></p>
+
+<h2>适合谁</h2>
+<ul>
+  <li>电商 / 独立站运营：订单表按仓库、地区、渠道拆给不同团队</li>
+  <li>财务 / 客服：大批量名单按分组切块处理</li>
+  <li>不想把整张客户表上传到在线拆表工具的人</li>
+</ul>
+
+<h2>隐私</h2>
+<p>全部拆分都在本机完成，不调用在线接口，不上传任何一行订单与客户数据。</p>
+
+<p class="foot">CSV Split · 本地工具系列 · 30/30 实测通过 · 购买支持：爱发电（微信 / 支付宝）</p>
+</body>
+</html>
